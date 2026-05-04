@@ -50,7 +50,7 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "Elena Rodriguez",          handle: "@elenar",          testimonial: "Starthub transformed how we work. The Miami community here is unparalleled.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg",          imageAlt: "miami office startup space"},
+          imageSrc: "http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg?_wi=1",          imageAlt: "miami office startup space"},
         {
           name: "Marcello Silva",          handle: "@marcellos",          testimonial: "The best office experience in Miami. Incredible support and amenities.",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/empty-office-with-analytics-diagrams-screen-running-economy-statistics-computers-business-space-startup-company-with-research-plans-charts-late-night-handheld-shot_482257-65066.jpg",          imageAlt: "miami office startup space"},
@@ -62,10 +62,10 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/colleagues-celebrating-work-medium-shot_23-2149305061.jpg",          imageAlt: "miami office startup space"},
         {
           name: "Alex Rivera",          handle: "@arivera",          testimonial: "The perfect ecosystem for any high-growth startup.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg",          imageAlt: "miami office startup space"},
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg?_wi=1",          imageAlt: "miami office startup space"},
       ]}
       tag="Join the Miami Tech Revolution"
-      imageSrc="http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/young-business-woman-travelling-by-electro-car_1303-20466.jpg",          alt: "Young business woman travelling by electro car"},
@@ -133,7 +133,7 @@ export default function LandingPage() {
       testimonials={[
         {
           id: "1",          name: "Elena Rodriguez",          role: "CEO",          company: "MiamiTech",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg?_wi=2"},
         {
           id: "2",          name: "Marcello Silva",          role: "CTO",          company: "CloudScale",          rating: 5,
           imageSrc: "http://img.b2bpic.net/free-photo/system-administrator-debugging-company-servers-preventing-failures_482257-124869.jpg"},
