@@ -61,7 +61,7 @@ export default function LandingPage() {
           handle: "@elenar",
           testimonial: "Starthub transformed how we work. The Miami community here is unparalleled.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg?_wi=1",
           imageAlt: "miami office startup space",
         },
         {
@@ -69,7 +69,7 @@ export default function LandingPage() {
           handle: "@marcellos",
           testimonial: "The best office experience in Miami. Incredible support and amenities.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-with-analytics-diagrams-screen-running-economy-statistics-computers-business-space-startup-company-with-research-plans-charts-late-night-handheld-shot_482257-65066.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-with-analytics-diagrams-screen-running-economy-statistics-computers-business-space-startup-company-with-research-plans-charts-late-night-handheld-shot_482257-65066.jpg?_wi=1",
           imageAlt: "miami office startup space",
         },
         {
@@ -77,7 +77,7 @@ export default function LandingPage() {
           handle: "@jlee",
           testimonial: "Scaling my startup became effortless once I joined Starthub.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/multiethnic-colleagues-working-laptop-together-office-looking-screen_1098-20303.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/multiethnic-colleagues-working-laptop-together-office-looking-screen_1098-20303.jpg?_wi=1",
           imageAlt: "miami office startup space",
         },
         {
@@ -93,12 +93,12 @@ export default function LandingPage() {
           handle: "@arivera",
           testimonial: "The perfect ecosystem for any high-growth startup.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg?_wi=1",
           imageAlt: "miami office startup space",
         },
       ]}
       tag="Join the Miami Tech Revolution"
-      imageSrc="http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/young-business-woman-travelling-by-electro-car_1303-20466.jpg",
@@ -136,7 +136,7 @@ export default function LandingPage() {
           description: "High-speed internet, ergonomic desks, and inspiring office hubs.",
           bentoComponent: "reveal-icon",
           icon: Building2,
-          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-with-analytics-diagrams-screen-running-economy-statistics-computers-business-space-startup-company-with-research-plans-charts-late-night-handheld-shot_482257-65066.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/empty-office-with-analytics-diagrams-screen-running-economy-statistics-computers-business-space-startup-company-with-research-plans-charts-late-night-handheld-shot_482257-65066.jpg?_wi=2",
           imageAlt: "modern open office desk",
         },
         {
@@ -144,7 +144,7 @@ export default function LandingPage() {
           description: "Connect with investors and top talent in the heart of Miami.",
           bentoComponent: "reveal-icon",
           icon: Users,
-          imageSrc: "http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/accountant-busy-modern-startup-agency-imputing-financial-figures-pc_482257-126653.jpg?_wi=3",
           imageAlt: "modern open office desk",
         },
         {
@@ -152,7 +152,7 @@ export default function LandingPage() {
           description: "Professional business address and mail handling for remote teams.",
           bentoComponent: "reveal-icon",
           icon: Globe,
-          imageSrc: "http://img.b2bpic.net/free-photo/multiethnic-colleagues-working-laptop-together-office-looking-screen_1098-20303.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/multiethnic-colleagues-working-laptop-together-office-looking-screen_1098-20303.jpg?_wi=2",
           imageAlt: "modern open office desk",
         },
       ]}
@@ -206,7 +206,7 @@ export default function LandingPage() {
           role: "CEO",
           company: "MiamiTech",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-mobile-phone_23-2148018672.jpg?_wi=2",
         },
         {
           id: "2",
